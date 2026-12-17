@@ -1,6 +1,6 @@
 # LayerSwap Ungated
 
-Version 0.1.0, for LayerSwap 1.14.67 to 1.14.80.
+Version 0.1.0, for LayerSwap 1.14.67 to 1.14.84.
 
 A small patch for the LayerSwap addon on WoW Forever. It takes out the limits LayerSwap itself puts on asking
 for a layer, so you decide when to ask, and it leaves Blizzard's own limits alone.

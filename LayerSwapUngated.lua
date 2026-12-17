@@ -1,5 +1,5 @@
 -- ==== LayerSwapUngated ====================================================================================
--- LayerSwap Ungated 0.1.0, for LayerSwap 1.14.67 to 1.14.80. MIT licence: see LICENSE and README.md.
+-- LayerSwap Ungated 0.1.0, for LayerSwap 1.14.67 to 1.14.84. MIT licence: see LICENSE and README.md.
 --
 -- Takes out the limits LayerSwap itself puts on asking for a layer. Blizzard's own limits are untouched.
 -- The install script adds this file to the end of LayerSwap.lua, in place of any copy already there; pasting it
