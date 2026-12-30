@@ -14,6 +14,10 @@ rem If LayerSwap.lua has no patch in it yet, keep a copy of it as LayerSwap-unpa
 findstr /c:"==== LayerSwapUngated" "%layerswap%" >nul
 if errorlevel 1 (
   copy /y "%layerswap%" "%unpatched%" >nul
+  if errorlevel 1 (
+    echo LayerSwap-unpatched.lua could not be written, so nothing was installed.
+    goto done
+  )
 ) else if not exist "%unpatched%" (
   echo LayerSwap.lua already has an older copy of the patch. Remove it as README.md says, then run this again.
   goto done
